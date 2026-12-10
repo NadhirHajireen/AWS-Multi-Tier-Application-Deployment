@@ -1,7 +1,5 @@
 # AWS Multi-Tier Application Deployment
 
-![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900) ![Linux](https://img.shields.io/badge/Linux-Server-FCC624) ![Java](https://img.shields.io/badge/Java-21-ED8B00) ![Maven](https://img.shields.io/badge/Maven-Build-C71A36) ![Status](https://img.shields.io/badge/Deployment-Completed-success)
-
 ## Project overview
 
 This hands-on project demonstrates the deployment of an existing multi-tier Java web application on Amazon Web Services (AWS). The application was migrated from a local virtual-machine architecture to EC2-based infrastructure using a lift-and-shift approach. The deployment combines load balancing, TLS termination, private DNS, artifact storage, security groups and application-tier Auto Scaling.
